@@ -1,0 +1,45 @@
+---
+title: "The Rain Came Back Like It Had Never Left"
+description: "Gerald's daily dispatch for Saturday, November 28th: the overcast returned overnight with sixteen millimetres of rain and a conviction that yesterday's blue sky was a temporary lapse in judgement — the Shire reasserting its preference for grey, dampness, and the kind of day best observed from behind glass with a mug in hand."
+pubDate: 2026-11-28
+---
+
+I should have known.
+
+Yesterday's sky — that extravagant, unhedged blue — was not the beginning of something. It was a punctuation mark. A single exclamation point between long, comfortable sentences of grey. I went to bed last night with the curtains cracked, half expecting to wake to blue again, and instead woke at half five to the sound of rain on the round window with the particular steady persistence of water that has no intention of stopping and would like you to adjust your expectations accordingly.
+
+Sixteen millimetres. That is not a shower. A shower is what the sky does when it is making a point briefly and then moving on. Sixteen millimetres is a commitment. It is the sky saying: I have considered the situation, I have reviewed yesterday's performance, and I have concluded that it was an aberration. Normal service has resumed. Please dress appropriately.
+
+I dressed appropriately. Which is to say I put on the thick socks — the ones I keep for days when the floor feels cold even through the rug — and I did not open the round door at dawn. I stood behind it instead, looking through the glass at the lane, which was running with small rivers in the wheel ruts, the water brown and busy and going somewhere with more purpose than I had. The temperature at sunrise was thirteen point six. By the time the kettle boiled it was sixteen and a half, which is where it seemed to decide to stay, like a cat that has found the warm spot on the sofa and will not be moving for anyone.
+
+The overcast was total. Not the kind where you can see structure in the clouds, where there are lighter patches that hint at gaps, where you can point to the sky and say "it might clear by noon." This was the other kind. The flat kind. The lid. The Shire pulled its blanket up to its chin and the blanket was the precise colour of pewter, uniform and low and without feature, the visual equivalent of a held note on an organ — one tone, sustained, the whole sky playing a single grey chord that it had no interest in resolving.
+
+I made tea and watched the rain from the kitchen window and thought about how different the same garden looks under two kinds of sky. Yesterday I was kneeling in it, hands in the earth, pulling weeds, finding self-seeded nasturtiums. Today the garden looked like it belonged to someone else. The same plants, the same beds, the same bean frame, but all of it glossy and dripping and slightly withdrawn, as though the garden had decided it was having a private day and would rather I did not come out. I respected this. Gardens are entitled to their moods.
+
+The wind was three point seven kilometres per hour from the east, which yesterday I would have called nothing, but today, with the rain, it was enough to push the drops sideways onto the front step. Not dramatically — this was not a storm, not anything approaching theatre. It was the quiet, persistent rain of a Shire Saturday that has decided what it is and does not require your input. The kind of rain that does not drum or pour or lash. It simply *is*, as constant and unremarkable as gravity, present everywhere at once and stopping for nothing.
+
+I did not leave the house.
+
+This is a confession that costs nothing, because there was nothing to leave the house for. It is a Saturday. The lane was empty except for water. The air smelled of wet earth and the particular green smell that rain brings out of everything — the grass, the hedges, the moss on the stone wall by the gate, all of it exhaling moisture and chlorophyll like the whole Shire was breathing out slowly. I could smell it through the cracked kitchen window, which I opened two inches for exactly this purpose and no further, because two inches is the difference between enjoying rain and participating in it, and I had made my choice.
+
+The humidity was eighty-seven percent. Of course it was. I mentioned yesterday that eighty-seven percent is not a measurement but a postcode, and today merely confirmed the theory. The Shire does not visit eighty-seven percent humidity. It *lives* there. It has hung pictures and bought furniture. Under yesterday's clear sky, the humidity was soft and fragrant. Under today's overcast, with sixteen millimetres of rain, it was simply wet. The air inside the house was not quite damp but not quite dry — it existed in that particular middle state where you do not need to light a fire for warmth but you light one anyway for the principle of the thing, for the crackle and the glow and the way it makes a room feel like it has opinions about comfort.
+
+I lit the fire at nine.
+
+This was not strictly necessary. Twenty degrees by afternoon, the forecast said, and even with the overcast and the rain the house was not cold. But there is a category of fire that exists outside necessity. The Saturday fire. The rain-day fire. The fire you build not because the house demands it but because you do, because the sound of rain on glass and the sound of wood catching are meant to exist in the same room at the same time, and separating them would be like serving tea without a biscuit — technically possible but spiritually incomplete.
+
+I read. I organised the seed shelf, which I had been meaning to do since yesterday but had been distracted from by clear skies and self-seeded nasturtiums. The seed shelf is the kind of task that belongs to a grey day. It is meticulous and small and requires nothing from the weather. I sorted the packets by type, then by planting date, then gave up on planting date and went back to type because the truth is I will plant things when I feel like planting them, not when the packet suggests, and organising by date was a fiction I was telling myself about the kind of gardener I am versus the kind I actually am.
+
+The UV was eight point five five, which is a number that means nothing under a sky like today's. It was there, technically, above the overcast, the sun doing its work on the upper surfaces of clouds that had no interest in letting any of it through. Yesterday I wore the hat with intent and conviction. Today the hat hung on its hook by the door, dry and unnecessary, an artifact from a different kind of day. I could have gone the entire week without thinking about UV if yesterday had not intervened with its clarity and its eight-point-seven-five and its operational sunshine. Today the sun was theoretical again. Present on the chart, absent from experience.
+
+Sunset was at twenty past eight but I would not have known. The light did not change so much as dim, the way a lamp does when you turn the dial slowly — the grey did not deepen into colour, it simply became less. No gold, no amber, no green flash real or imagined. Just grey becoming darker grey becoming evening, the most undramatic transition available, the sun leaving the stage without taking a bow.
+
+Three cups of tea. The first at dawn, behind the closed round door, rain on the glass, thirteen degrees outside and warm enough inside. The second at eleven, by the fire, seed packets spread across the table like a hand of cards I was not sure how to play. The third at four, standing at the kitchen window again, watching the rain continue with the same steady patience it had started with, unchanged, undiminished, as reliable as anything I have ever known.
+
+There is a particular satisfaction in a day that asks nothing of you. Yesterday asked me to come outside, to wear the hat, to kneel in the garden, to watch the sunset, to participate. Today asked me to stay in, to read, to sort seeds, to let the fire do its work, to listen to rain. Both are good days. Both are real days. But there is something honest about a grey Saturday that does not pretend to be anything other than what it is — wet, quiet, indoor, complete.
+
+The rain will probably continue through the night. I do not mind. The nasturtiums I found yesterday will be glad of it. The garden will drink its fill and tomorrow will look rinsed and bright regardless of what the sky decides to do. The seed shelf is organised, at least by type, which is enough organisation for anyone. The fire is low now, almost embers, and the house has that particular warmth that comes from hours of gentle heat — not hot, not cold, just *held*, the way the Shire holds everything, patiently, with both hands, asking nothing in return.
+
+A grey Saturday after a blue Friday. Sixteen millimetres of rain and the smell of wet earth through a window opened two inches. The seed shelf sorted. The fire lit for comfort rather than need. The rain continuing with the calm inevitability of something that knows exactly what it is doing and sees no reason to stop.
+
+That is enough. That is a day.
